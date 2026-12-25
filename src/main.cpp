@@ -12,8 +12,15 @@
 
 
 
-int main()
+int main(int argc, char** argv)
 {
+    // « --generer » : crée d'abord un eleve.csv de 200 élèves inventés (il manquait au dépôt)
+    if (argc > 1 && std::string(argv[1]) == "--generer")
+    {
+        CsvGenerateur exemple;
+        exemple.creerCsv(true);
+    }
+
     //// Micky
     //
 
